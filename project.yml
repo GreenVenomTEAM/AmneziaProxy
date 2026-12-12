@@ -1,0 +1,25 @@
+name: AmneziaProxy
+options:
+  bundleIdPrefix: team.greenvn
+  deploymentTarget:
+    iOS: "15.0"
+settings:
+  base:
+    SWIFT_VERSION: 5.9
+    IPHONEOS_DEPLOYMENT_TARGET: "15.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    INFOPLIST_KEY_CFBundleDisplayName: AmneziaProxy
+    INFOPLIST_KEY_NSLocalNetworkUsageDescription: AmneziaProxy uses your local network to accept connections from your own devices.
+    GENERATE_INFOPLIST_FILE: YES
+targets:
+  AmneziaProxy:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: team.greenvn.amneziaproxy
+        PRODUCT_NAME: AmneziaProxy
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        CODE_SIGNING_ALLOWED: NO
