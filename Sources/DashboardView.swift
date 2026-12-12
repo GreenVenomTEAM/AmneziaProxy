@@ -45,7 +45,7 @@ struct DashboardView: View {
                     .foregroundStyle(.white)
                 Text("LOCAL TELEGRAM GATEWAY")
                     .font(.system(size: 10, weight: .semibold, design: .rounded))
-                    .tracking(1.3).foregroundStyle(APStyle.muted)
+                    .kerning(1.3).foregroundStyle(APStyle.muted)
             }
             Spacer()
             Image(systemName: "gearshape")
@@ -60,7 +60,7 @@ struct DashboardView: View {
             HStack {
                 Label("SERVICE STATUS", systemImage: "circle.hexagongrid.fill")
                     .font(.system(size: 11, weight: .semibold))
-                    .tracking(1).foregroundStyle(APStyle.muted)
+                    .kerning(1).foregroundStyle(APStyle.muted)
                 Spacer()
                 Text(model.isRunning ? "ACTIVE" : "STOPPED")
                     .font(.system(size: 10, weight: .bold))
@@ -130,13 +130,13 @@ struct DashboardView: View {
 
     private var footer: some View {
         Text("LOCAL-FIRST • NO CLOUD ACCOUNT REQUIRED")
-            .font(.system(size: 9, weight: .semibold)).tracking(1.1)
+            .font(.system(size: 9, weight: .semibold)).kerning(1.1)
             .foregroundStyle(APStyle.muted.opacity(0.75))
             .frame(maxWidth: .infinity).padding(.top, 4)
     }
 
     private func sectionLabel(_ value: String) -> some View {
-        Text(value).font(.system(size: 10, weight: .bold)).tracking(1.2)
+        Text(value).font(.system(size: 10, weight: .bold)).kerning(1.2)
             .foregroundStyle(APStyle.muted)
     }
 }
